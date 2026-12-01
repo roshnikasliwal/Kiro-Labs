@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiro Labs: get started with Kiro</title>
+<meta name="description" content="Hands-on labs to get started with Kiro, the agentic IDE and CLI.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="home">
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html">Kiro Labs</a>
+  <a class="nav" href="#quickstart">Quickstart</a>
+  <a class="nav" href="#tracks">Tracks</a>
+  <a class="nav" href="#paths">Paths</a>
+  <button id="theme-toggle" type="button" aria-label="Toggle theme">Theme</button>
+</div></header>
+<main class="wrap">
+  <div class="hero">
+    <h1>Get started with Kiro, hands on</h1>
+    <p>Short, practical labs that take you from install to shipping a feature with specs, steering, hooks, MCP and the CLI.</p>
+    <a class="btn primary" href="#paths">Pick a learning path</a>
+    <div class="stats" id="stats"></div>
+  </div>
+  <section id="quickstart">
+    <h2>Start here: 5 minutes</h2>
+    <p>Install the CLI, sign in, and ask Kiro your first question.</p>
+    <div class="terminal"><span class="c"># open a project, then start a chat</span>
+<span class="p">$</span> cd my-project
+<span class="p">$</span> kiro-cli chat
+<span class="p">&gt;</span> Explain how this repository is organized</div>
+    <p><a href="lab.html?id=00-how-kiro-works">Open the first lab</a></p>
+  </section>
+  <section>
+    <h2>How you learn</h2>
+    <p>Choose a track. Labs show the steps for your track, and Kiro Labs remembers your choice.</p>
+    <div class="tracks" id="tracks"></div>
+  </section>
+  <section>
+    <h2>Learning paths</h2>
+    <div id="paths"></div>
+  </section>
+</main>
+<footer><div class="wrap">Kiro Labs is a community project. Progress is stored only in your browser.</div></footer>
+<script src="assets/lib.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

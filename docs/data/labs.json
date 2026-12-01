@@ -1,0 +1,14 @@
+{
+  "tracks": [
+    { "id": "ide", "name": "IDE", "description": "Kiro IDE" },
+    { "id": "cli", "name": "CLI", "description": "kiro-cli in your terminal" },
+    { "id": "specs", "name": "Specs & Steering", "description": "Configuration as files" },
+    { "id": "hooks-mcp", "name": "Hooks & MCP", "description": "Automation and external tools" }
+  ],
+  "paths": [
+    { "id": "essentials", "title": "30-minute essentials", "description": "Get productive with Kiro fast.", "labs": ["00-how-kiro-works"] }
+  ],
+  "labs": [
+    { "id": "00-how-kiro-works", "title": "How Kiro works", "summary": "Placeholder lab; replaced by starter content.", "minutes": 10 }
+  ]
+}

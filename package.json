@@ -1,0 +1,5 @@
+{
+  "name": "kiro-labs",
+  "private": true,
+  "scripts": { "test": "node --test", "validate": "node scripts/validate-labs.mjs" }
+}
