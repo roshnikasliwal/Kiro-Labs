@@ -1,14 +1,26 @@
 {
   "tracks": [
-    { "id": "ide", "name": "IDE", "description": "Kiro IDE" },
-    { "id": "cli", "name": "CLI", "description": "kiro-cli in your terminal" },
-    { "id": "specs", "name": "Specs & Steering", "description": "Configuration as files" },
-    { "id": "hooks-mcp", "name": "Hooks & MCP", "description": "Automation and external tools" }
+    { "id": "ide", "name": "IDE", "description": "Follow along in the Kiro IDE." },
+    { "id": "cli", "name": "CLI", "description": "Follow along with kiro-cli in your terminal." },
+    { "id": "specs", "name": "Specs & Steering", "description": "Configuration as files in .kiro/." },
+    { "id": "hooks-mcp", "name": "Hooks & MCP", "description": "Automation and external tools." }
   ],
   "paths": [
-    { "id": "essentials", "title": "30-minute essentials", "description": "Get productive with Kiro fast.", "labs": ["00-how-kiro-works"] }
+    { "id": "essentials", "title": "30-minute essentials", "description": "Get productive with Kiro fast.", "labs": ["00-how-kiro-works", "01-install-and-sign-in", "02-first-chat-and-vibe", "03-spec-driven-development"] },
+    { "id": "spec-driven", "title": "Spec-driven developer", "description": "Plan with specs, steer with files, guard with hooks.", "labs": ["01-install-and-sign-in", "03-spec-driven-development", "04-steering-files", "05-agent-hooks", "09-ship-a-feature"] },
+    { "id": "platform", "title": "Platform and team lead", "description": "Standardize Kiro for a team.", "labs": ["04-steering-files", "05-agent-hooks", "06-mcp-servers", "08-powers-and-custom-agents"] },
+    { "id": "cli-power", "title": "CLI power user", "description": "Work in the terminal and extend Kiro.", "labs": ["01-install-and-sign-in", "07-kiro-cli-basics", "06-mcp-servers", "08-powers-and-custom-agents"] }
   ],
   "labs": [
-    { "id": "00-how-kiro-works", "title": "How Kiro works", "summary": "Placeholder lab; replaced by starter content.", "minutes": 10 }
+    { "id": "00-how-kiro-works", "title": "How Kiro works", "summary": "The mental model: chat, specs, steering, hooks, and MCP.", "minutes": 5 },
+    { "id": "01-install-and-sign-in", "title": "Install Kiro and sign in", "summary": "Install the IDE or CLI and send your first message.", "minutes": 5 },
+    { "id": "02-first-chat-and-vibe", "title": "First chat and vibe session", "summary": "Build a tiny app in conversation and learn to add context.", "minutes": 10 },
+    { "id": "03-spec-driven-development", "title": "Spec-driven development", "summary": "Go from idea to requirements, design, and tasks.", "minutes": 20 },
+    { "id": "04-steering-files", "title": "Steering files", "summary": "Teach Kiro your conventions with markdown in .kiro/steering.", "minutes": 15 },
+    { "id": "05-agent-hooks", "title": "Agent hooks", "summary": "Run agent actions automatically on file events.", "minutes": 15 },
+    { "id": "06-mcp-servers", "title": "MCP servers", "summary": "Connect Kiro to outside tools through mcp.json.", "minutes": 20 },
+    { "id": "07-kiro-cli-basics", "title": "Kiro CLI basics", "summary": "Interactive chat, permissions, and headless runs.", "minutes": 15 },
+    { "id": "08-powers-and-custom-agents", "title": "Powers and custom agents", "summary": "Specialize Kiro with scoped agents and installable powers.", "minutes": 20 },
+    { "id": "09-ship-a-feature", "title": "Ship a feature end to end", "summary": "Combine steering, a spec, and a hook to deliver a change.", "minutes": 30 }
   ]
 }
