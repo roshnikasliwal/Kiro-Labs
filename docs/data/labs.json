@@ -10,7 +10,8 @@
     { "id": "spec-driven", "title": "Spec-driven developer", "description": "Plan with specs, steer with files, guard with hooks.", "labs": ["01-install-and-sign-in", "03-spec-driven-development", "04-steering-files", "05-agent-hooks", "09-ship-a-feature"] },
     { "id": "platform", "title": "Platform and team lead", "description": "Standardize Kiro for a team.", "labs": ["04-steering-files", "05-agent-hooks", "06-mcp-servers", "08-powers-and-custom-agents"] },
     { "id": "cli-power", "title": "CLI power user", "description": "Work in the terminal and extend Kiro.", "labs": ["01-install-and-sign-in", "07-kiro-cli-basics", "06-mcp-servers", "08-powers-and-custom-agents"] },
-    { "id": "advanced", "title": "Advanced Kiro", "description": "Deepen each Kiro product: specs, steering, hooks, MCP, CLI, and powers.", "labs": ["10-advanced-specs", "11-advanced-steering", "12-advanced-hooks", "13-advanced-mcp", "14-advanced-cli", "15-advanced-powers-and-agents"] }
+    { "id": "advanced", "title": "Advanced Kiro", "description": "Deepen each Kiro product: specs, steering, hooks, MCP, CLI, and powers.", "labs": ["10-advanced-specs", "11-advanced-steering", "12-advanced-hooks", "13-advanced-mcp", "14-advanced-cli", "15-advanced-powers-and-agents"] },
+    { "id": "enterprise", "title": "Enterprise SDD", "description": "Roll out and govern spec-driven development across teams and repositories.", "labs": ["03-spec-driven-development", "04-steering-files", "05-agent-hooks", "16-sdd-governance-at-scale", "17-team-and-org-rollout", "18-security-and-compliance", "19-cicd-and-spec-traceability", "20-measuring-adoption-and-roi"] }
   ],
   "labs": [
     { "id": "00-how-kiro-works", "title": "How Kiro works", "summary": "The mental model: chat, specs, steering, hooks, and MCP.", "minutes": 5 },
@@ -28,6 +29,11 @@
     { "id": "12-advanced-hooks", "title": "Advanced hooks", "summary": "Write JSON hooks, gate tool calls, and avoid hook loops.", "minutes": 25 },
     { "id": "13-advanced-mcp", "title": "Advanced MCP", "summary": "Multiple servers, config levels, secrets in env, tool limits, and debugging.", "minutes": 25 },
     { "id": "14-advanced-cli", "title": "Advanced CLI", "summary": "Headless and CI runs, scoped permissions, and custom agents.", "minutes": 25 },
-    { "id": "15-advanced-powers-and-agents", "title": "Advanced powers and custom agents", "summary": "Author a power and compose an agent with steering, hooks, and MCP.", "minutes": 30 }
+    { "id": "15-advanced-powers-and-agents", "title": "Advanced powers and custom agents", "summary": "Author a power and compose an agent with steering, hooks, and MCP.", "minutes": 30 },
+    { "id": "16-sdd-governance-at-scale", "title": "SDD governance at scale", "summary": "Own, review, and distribute specs and steering across many repositories.", "minutes": 30 },
+    { "id": "17-team-and-org-rollout", "title": "Team and org rollout", "summary": "Plan a phased rollout with a pilot, identity setup, shared templates, and training.", "minutes": 30 },
+    { "id": "18-security-and-compliance", "title": "Security and compliance", "summary": "Apply Kiro security controls, MCP allow-lists, guardrails, and audit evidence.", "minutes": 35 },
+    { "id": "19-cicd-and-spec-traceability", "title": "CI/CD and spec traceability", "summary": "Link specs to PRs and tests, add CI checks, and run Kiro headless.", "minutes": 35 },
+    { "id": "20-measuring-adoption-and-roi", "title": "Measuring adoption and ROI", "summary": "Pick metrics, take baselines, read usage data, and improve steering.", "minutes": 25 }
   ]
 }
