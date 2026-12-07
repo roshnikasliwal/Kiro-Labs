@@ -11,7 +11,8 @@
     { "id": "platform", "title": "Platform and team lead", "description": "Standardize Kiro for a team.", "labs": ["04-steering-files", "05-agent-hooks", "06-mcp-servers", "08-powers-and-custom-agents"] },
     { "id": "cli-power", "title": "CLI power user", "description": "Work in the terminal and extend Kiro.", "labs": ["01-install-and-sign-in", "07-kiro-cli-basics", "06-mcp-servers", "08-powers-and-custom-agents"] },
     { "id": "advanced", "title": "Advanced Kiro", "description": "Deepen each Kiro product: specs, steering, hooks, MCP, CLI, and powers.", "labs": ["10-advanced-specs", "11-advanced-steering", "12-advanced-hooks", "13-advanced-mcp", "14-advanced-cli", "15-advanced-powers-and-agents"] },
-    { "id": "enterprise", "title": "Enterprise SDD", "description": "Roll out and govern spec-driven development across teams and repositories.", "labs": ["03-spec-driven-development", "04-steering-files", "05-agent-hooks", "16-sdd-governance-at-scale", "17-team-and-org-rollout", "18-security-and-compliance", "19-cicd-and-spec-traceability", "20-measuring-adoption-and-roi"] }
+    { "id": "enterprise", "title": "Enterprise SDD", "description": "Roll out and govern spec-driven development across teams and repositories.", "labs": ["03-spec-driven-development", "04-steering-files", "05-agent-hooks", "16-sdd-governance-at-scale", "17-team-and-org-rollout", "18-security-and-compliance", "19-cicd-and-spec-traceability", "20-measuring-adoption-and-roi"] },
+    { "id": "aws-ai-agents", "title": "AWS AI and agents", "description": "Use Kiro with AWS AI services and MCP servers, then build, deploy, and operate agents on AWS. Includes cost warnings and clean-up steps.", "labs": ["21-aws-mcp-servers-in-kiro", "22-bedrock-rag-and-guardrails", "23-aws-ai-service-selection", "24-build-an-agent-on-agentcore", "25-agents-with-iac-cdk-terraform", "26-operating-agents-on-aws"] }
   ],
   "labs": [
     { "id": "00-how-kiro-works", "title": "How Kiro works", "summary": "The mental model: chat, specs, steering, hooks, and MCP.", "minutes": 5 },
@@ -34,6 +35,12 @@
     { "id": "17-team-and-org-rollout", "title": "Team and org rollout", "summary": "Plan a phased rollout with a pilot, identity setup, shared templates, and training.", "minutes": 30 },
     { "id": "18-security-and-compliance", "title": "Security and compliance", "summary": "Apply Kiro security controls, MCP allow-lists, guardrails, and audit evidence.", "minutes": 35 },
     { "id": "19-cicd-and-spec-traceability", "title": "CI/CD and spec traceability", "summary": "Link specs to PRs and tests, add CI checks, and run Kiro headless.", "minutes": 35 },
-    { "id": "20-measuring-adoption-and-roi", "title": "Measuring adoption and ROI", "summary": "Pick metrics, take baselines, read usage data, and improve steering.", "minutes": 25 }
+    { "id": "20-measuring-adoption-and-roi", "title": "Measuring adoption and ROI", "summary": "Pick metrics, take baselines, read usage data, and improve steering.", "minutes": 25 },
+    { "id": "21-aws-mcp-servers-in-kiro", "title": "AWS MCP servers in Kiro", "summary": "Connect AWS documentation, the managed AWS MCP Server, and IaC servers, with an approval policy.", "minutes": 30 },
+    { "id": "22-bedrock-rag-and-guardrails", "title": "Bedrock Knowledge Bases and Guardrails", "summary": "Spec a RAG feature, query a knowledge base from Kiro, and test Guardrails.", "minutes": 45 },
+    { "id": "23-aws-ai-service-selection", "title": "Choosing AWS AI services", "summary": "Compare Bedrock, SageMaker AI, and Amazon Q with cited docs and a recorded decision.", "minutes": 25 },
+    { "id": "24-build-an-agent-on-agentcore", "title": "Build an agent on AgentCore", "summary": "Scaffold, test, deploy, and tear down an agent on Amazon Bedrock AgentCore.", "minutes": 45 },
+    { "id": "25-agents-with-iac-cdk-terraform", "title": "Agent infrastructure with CDK or Terraform", "summary": "Generate, review, preview, and deploy serverless agent infrastructure as code.", "minutes": 45 },
+    { "id": "26-operating-agents-on-aws", "title": "Operate agents on AWS", "summary": "Observability, cost controls, a read-only Kiro review pipeline, and a runbook.", "minutes": 35 }
   ]
 }
