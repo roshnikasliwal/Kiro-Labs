@@ -12,7 +12,8 @@
     { "id": "cli-power", "title": "CLI power user", "description": "Work in the terminal and extend Kiro.", "labs": ["01-install-and-sign-in", "07-kiro-cli-basics", "06-mcp-servers", "08-powers-and-custom-agents"] },
     { "id": "advanced", "title": "Advanced Kiro", "description": "Deepen each Kiro product: specs, steering, hooks, MCP, CLI, and powers.", "labs": ["10-advanced-specs", "11-advanced-steering", "12-advanced-hooks", "13-advanced-mcp", "14-advanced-cli", "15-advanced-powers-and-agents"] },
     { "id": "enterprise", "title": "Enterprise SDD", "description": "Roll out and govern spec-driven development across teams and repositories.", "labs": ["03-spec-driven-development", "04-steering-files", "05-agent-hooks", "16-sdd-governance-at-scale", "17-team-and-org-rollout", "18-security-and-compliance", "19-cicd-and-spec-traceability", "20-measuring-adoption-and-roi"] },
-    { "id": "aws-ai-agents", "title": "AWS AI and agents", "description": "Use Kiro with AWS AI services and MCP servers, then build, deploy, and operate agents on AWS. Includes cost warnings and clean-up steps.", "labs": ["21-aws-mcp-servers-in-kiro", "22-bedrock-rag-and-guardrails", "23-aws-ai-service-selection", "24-build-an-agent-on-agentcore", "25-agents-with-iac-cdk-terraform", "26-operating-agents-on-aws"] }
+    { "id": "aws-ai-agents", "title": "AWS AI and agents", "description": "Use Kiro with AWS AI services and MCP servers, then build, deploy, and operate agents on AWS. Includes cost warnings and clean-up steps.", "labs": ["21-aws-mcp-servers-in-kiro", "22-bedrock-rag-and-guardrails", "23-aws-ai-service-selection", "24-build-an-agent-on-agentcore", "25-agents-with-iac-cdk-terraform", "26-operating-agents-on-aws"] },
+    { "id": "aws-blog-samples", "title": "AWS ML Blog samples with Kiro", "description": "Hands-on adaptations of AWS Machine Learning Blog posts and samples: usage analytics, agent skills, lifecycle hooks, and agent governance. Includes cost warnings and source credits.", "labs": ["21-aws-mcp-servers-in-kiro", "27-monitor-kiro-usage-with-quick", "28-agent-skills-distributed-kv-caching", "29-agentcore-lifecycle-hooks-refund-desk", "30-graduated-agent-autonomy-bmw-pattern"] }
   ],
   "labs": [
     { "id": "00-how-kiro-works", "title": "How Kiro works", "summary": "The mental model: chat, specs, steering, hooks, and MCP.", "minutes": 5 },
@@ -41,6 +42,10 @@
     { "id": "23-aws-ai-service-selection", "title": "Choosing AWS AI services", "summary": "Compare Bedrock, SageMaker AI, and Amazon Q with cited docs and a recorded decision.", "minutes": 25 },
     { "id": "24-build-an-agent-on-agentcore", "title": "Build an agent on AgentCore", "summary": "Scaffold, test, deploy, and tear down an agent on Amazon Bedrock AgentCore.", "minutes": 45 },
     { "id": "25-agents-with-iac-cdk-terraform", "title": "Agent infrastructure with CDK or Terraform", "summary": "Generate, review, preview, and deploy serverless agent infrastructure as code.", "minutes": 45 },
-    { "id": "26-operating-agents-on-aws", "title": "Operate agents on AWS", "summary": "Observability, cost controls, a read-only Kiro review pipeline, and a runbook.", "minutes": 35 }
+    { "id": "26-operating-agents-on-aws", "title": "Operate agents on AWS", "summary": "Observability, cost controls, a read-only Kiro review pipeline, and a runbook.", "minutes": 35 },
+    { "id": "27-monitor-kiro-usage-with-quick", "title": "Monitor Kiro usage with a spec-first dashboard", "summary": "Spec a usage-analytics dashboard, review the AWS sample read-only, and design access control for usage data.", "minutes": 35 },
+    { "id": "28-agent-skills-distributed-kv-caching", "title": "Agent skills: distributed KV caching", "summary": "Read a real agent skill, compare it with steering and Powers, and spec an evaluation before spending.", "minutes": 40 },
+    { "id": "29-agentcore-lifecycle-hooks-refund-desk", "title": "AgentCore lifecycle hooks and Kiro hooks", "summary": "Build a deterministic refund policy and guard it with Kiro hooks and steering.", "minutes": 40 },
+    { "id": "30-graduated-agent-autonomy-bmw-pattern", "title": "Graduated agent autonomy (BMW pattern)", "summary": "Define autonomy levels in steering, map them to Kiro controls, and spec an agent registry.", "minutes": 35 }
   ]
 }
