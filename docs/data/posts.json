@@ -1,0 +1,1276 @@
+{
+  "posts": [
+    {
+      "id": "2026-10-01-write-requirements-first-concept",
+      "date": "2026-10-01",
+      "title": "Write requirements first: concept",
+      "summary": "A spec starts with requirements.md, where each requirement says what the system must do and how you will know it is done."
+    },
+    {
+      "id": "2026-10-02-design-before-tasks-concept",
+      "date": "2026-10-02",
+      "title": "Design before tasks: concept",
+      "summary": "design.md records architecture, data models, and error handling before any code is written."
+    },
+    {
+      "id": "2026-10-03-small-spec-tasks-concept",
+      "date": "2026-10-03",
+      "title": "Small spec tasks: concept",
+      "summary": "tasks.md breaks a feature into steps that Kiro can execute one at a time."
+    },
+    {
+      "id": "2026-10-04-steering-for-conventions-concept",
+      "date": "2026-10-04",
+      "title": "Steering for conventions: concept",
+      "summary": "Steering files in .kiro/steering/ give Kiro standing knowledge about your project."
+    },
+    {
+      "id": "2026-10-05-scoped-steering-files-concept",
+      "date": "2026-10-05",
+      "title": "Scoped steering files: concept",
+      "summary": "Steering can apply always, only for matching files, or only when you reference it manually."
+    },
+    {
+      "id": "2026-10-06-agent-hooks-on-save-concept",
+      "date": "2026-10-06",
+      "title": "Agent hooks on save: concept",
+      "summary": "A hook runs an agent action when an event fires, such as saving a file."
+    },
+    {
+      "id": "2026-10-07-hooks-for-review-concept",
+      "date": "2026-10-07",
+      "title": "Hooks for review: concept",
+      "summary": "Hooks can run a review step before work is considered finished."
+    },
+    {
+      "id": "2026-10-08-mcp-servers-basics-concept",
+      "date": "2026-10-08",
+      "title": "MCP servers basics: concept",
+      "summary": "Model Context Protocol servers give Kiro tools and data beyond your workspace."
+    },
+    {
+      "id": "2026-10-09-mcp-configuration-scope-concept",
+      "date": "2026-10-09",
+      "title": "MCP configuration scope: concept",
+      "summary": "MCP settings can live at the workspace level or at the user level."
+    },
+    {
+      "id": "2026-10-10-mcp-tool-approval-concept",
+      "date": "2026-10-10",
+      "title": "MCP tool approval: concept",
+      "summary": "You decide which MCP tools Kiro may run without asking."
+    },
+    {
+      "id": "2026-10-11-cli-chat-sessions-concept",
+      "date": "2026-10-11",
+      "title": "CLI chat sessions: concept",
+      "summary": "kiro-cli chat opens an interactive session in your terminal, in the current directory."
+    },
+    {
+      "id": "2026-10-12-cli-in-scripts-concept",
+      "date": "2026-10-12",
+      "title": "CLI in scripts: concept",
+      "summary": "The CLI makes Kiro usable from shell workflows, not only from the IDE."
+    },
+    {
+      "id": "2026-10-13-custom-agents-concept",
+      "date": "2026-10-13",
+      "title": "Custom agents: concept",
+      "summary": "A custom agent bundles a prompt, tools, and permissions for one kind of job."
+    },
+    {
+      "id": "2026-10-14-agent-permissions-concept",
+      "date": "2026-10-14",
+      "title": "Agent permissions: concept",
+      "summary": "Permissions decide what an agent can read, write, and run."
+    },
+    {
+      "id": "2026-10-15-powers-concept",
+      "date": "2026-10-15",
+      "title": "Powers: concept",
+      "summary": "A power packages tools, documentation, and guidance for one technology so Kiro can use them together."
+    },
+    {
+      "id": "2026-10-16-context-with-file-references-concept",
+      "date": "2026-10-16",
+      "title": "Context with file references: concept",
+      "summary": "You can point Kiro at specific files so the answer is grounded in your code."
+    },
+    {
+      "id": "2026-10-17-vibe-versus-spec-concept",
+      "date": "2026-10-17",
+      "title": "Vibe versus spec: concept",
+      "summary": "Vibe mode suits exploration and small edits, while specs suit features with many parts."
+    },
+    {
+      "id": "2026-10-18-writing-good-prompts-concept",
+      "date": "2026-10-18",
+      "title": "Writing good prompts: concept",
+      "summary": "A good prompt states the goal, the constraints, and the definition of done."
+    },
+    {
+      "id": "2026-10-19-reviewing-agent-diffs-concept",
+      "date": "2026-10-19",
+      "title": "Reviewing agent diffs: concept",
+      "summary": "Agent output is a proposal, and the diff is where you decide."
+    },
+    {
+      "id": "2026-10-20-tests-with-kiro-concept",
+      "date": "2026-10-20",
+      "title": "Tests with Kiro: concept",
+      "summary": "Kiro can write tests, but tests are only useful if they can fail."
+    },
+    {
+      "id": "2026-10-21-refactoring-safely-concept",
+      "date": "2026-10-21",
+      "title": "Refactoring safely: concept",
+      "summary": "Refactors work best when behavior is pinned by tests first."
+    },
+    {
+      "id": "2026-10-22-debugging-with-kiro-concept",
+      "date": "2026-10-22",
+      "title": "Debugging with Kiro: concept",
+      "summary": "Give Kiro the evidence, not only the symptom."
+    },
+    {
+      "id": "2026-10-23-code-review-prep-concept",
+      "date": "2026-10-23",
+      "title": "Code review prep: concept",
+      "summary": "Kiro can prepare your change for review before a teammate sees it."
+    },
+    {
+      "id": "2026-10-24-documentation-upkeep-concept",
+      "date": "2026-10-24",
+      "title": "Documentation upkeep: concept",
+      "summary": "Docs go stale unless updating them is part of the change."
+    },
+    {
+      "id": "2026-10-25-security-review-concept",
+      "date": "2026-10-25",
+      "title": "Security review: concept",
+      "summary": "Treat Kiro output as untrusted until you have reviewed it."
+    },
+    {
+      "id": "2026-10-26-secrets-handling-concept",
+      "date": "2026-10-26",
+      "title": "Secrets handling: concept",
+      "summary": "Secrets never belong in prompts, steering files, or committed config."
+    },
+    {
+      "id": "2026-10-27-monorepo-workflows-concept",
+      "date": "2026-10-27",
+      "title": "Monorepo workflows: concept",
+      "summary": "Large repositories need clear boundaries for what Kiro should look at."
+    },
+    {
+      "id": "2026-10-28-onboarding-with-kiro-concept",
+      "date": "2026-10-28",
+      "title": "Onboarding with Kiro: concept",
+      "summary": "Kiro can help a new teammate learn a codebase quickly."
+    },
+    {
+      "id": "2026-10-29-legacy-code-concept",
+      "date": "2026-10-29",
+      "title": "Legacy code: concept",
+      "summary": "Old code needs understanding before changing."
+    },
+    {
+      "id": "2026-10-30-infrastructure-as-code-concept",
+      "date": "2026-10-30",
+      "title": "Infrastructure as code: concept",
+      "summary": "Kiro can draft infrastructure code, but you own what gets deployed."
+    },
+    {
+      "id": "2026-10-31-working-with-apis-concept",
+      "date": "2026-10-31",
+      "title": "Working with APIs: concept",
+      "summary": "Clear contracts make agent work easier."
+    },
+    {
+      "id": "2026-11-01-data-and-migrations-concept",
+      "date": "2026-11-01",
+      "title": "Data and migrations: concept",
+      "summary": "Database changes are hard to undo, so slow down."
+    },
+    {
+      "id": "2026-11-02-performance-work-concept",
+      "date": "2026-11-02",
+      "title": "Performance work: concept",
+      "summary": "Measure before optimizing."
+    },
+    {
+      "id": "2026-11-03-accessibility-checks-concept",
+      "date": "2026-11-03",
+      "title": "Accessibility checks: concept",
+      "summary": "Accessibility problems are cheaper to fix when found early."
+    },
+    {
+      "id": "2026-11-04-team-rollout-concept",
+      "date": "2026-11-04",
+      "title": "Team rollout: concept",
+      "summary": "A team adopts Kiro faster with shared conventions."
+    },
+    {
+      "id": "2026-11-05-measuring-value-concept",
+      "date": "2026-11-05",
+      "title": "Measuring value: concept",
+      "summary": "Track outcomes, not only usage."
+    },
+    {
+      "id": "2026-11-06-write-requirements-first-steps",
+      "date": "2026-11-06",
+      "title": "Write requirements first: steps",
+      "summary": "A spec starts with requirements.md, where each requirement says what the system must do and how you will know it is done."
+    },
+    {
+      "id": "2026-11-07-design-before-tasks-steps",
+      "date": "2026-11-07",
+      "title": "Design before tasks: steps",
+      "summary": "design.md records architecture, data models, and error handling before any code is written."
+    },
+    {
+      "id": "2026-11-08-small-spec-tasks-steps",
+      "date": "2026-11-08",
+      "title": "Small spec tasks: steps",
+      "summary": "tasks.md breaks a feature into steps that Kiro can execute one at a time."
+    },
+    {
+      "id": "2026-11-09-steering-for-conventions-steps",
+      "date": "2026-11-09",
+      "title": "Steering for conventions: steps",
+      "summary": "Steering files in .kiro/steering/ give Kiro standing knowledge about your project."
+    },
+    {
+      "id": "2026-11-10-scoped-steering-files-steps",
+      "date": "2026-11-10",
+      "title": "Scoped steering files: steps",
+      "summary": "Steering can apply always, only for matching files, or only when you reference it manually."
+    },
+    {
+      "id": "2026-11-11-agent-hooks-on-save-steps",
+      "date": "2026-11-11",
+      "title": "Agent hooks on save: steps",
+      "summary": "A hook runs an agent action when an event fires, such as saving a file."
+    },
+    {
+      "id": "2026-11-12-hooks-for-review-steps",
+      "date": "2026-11-12",
+      "title": "Hooks for review: steps",
+      "summary": "Hooks can run a review step before work is considered finished."
+    },
+    {
+      "id": "2026-11-13-mcp-servers-basics-steps",
+      "date": "2026-11-13",
+      "title": "MCP servers basics: steps",
+      "summary": "Model Context Protocol servers give Kiro tools and data beyond your workspace."
+    },
+    {
+      "id": "2026-11-14-mcp-configuration-scope-steps",
+      "date": "2026-11-14",
+      "title": "MCP configuration scope: steps",
+      "summary": "MCP settings can live at the workspace level or at the user level."
+    },
+    {
+      "id": "2026-11-15-mcp-tool-approval-steps",
+      "date": "2026-11-15",
+      "title": "MCP tool approval: steps",
+      "summary": "You decide which MCP tools Kiro may run without asking."
+    },
+    {
+      "id": "2026-11-16-cli-chat-sessions-steps",
+      "date": "2026-11-16",
+      "title": "CLI chat sessions: steps",
+      "summary": "kiro-cli chat opens an interactive session in your terminal, in the current directory."
+    },
+    {
+      "id": "2026-11-17-cli-in-scripts-steps",
+      "date": "2026-11-17",
+      "title": "CLI in scripts: steps",
+      "summary": "The CLI makes Kiro usable from shell workflows, not only from the IDE."
+    },
+    {
+      "id": "2026-11-18-custom-agents-steps",
+      "date": "2026-11-18",
+      "title": "Custom agents: steps",
+      "summary": "A custom agent bundles a prompt, tools, and permissions for one kind of job."
+    },
+    {
+      "id": "2026-11-19-agent-permissions-steps",
+      "date": "2026-11-19",
+      "title": "Agent permissions: steps",
+      "summary": "Permissions decide what an agent can read, write, and run."
+    },
+    {
+      "id": "2026-11-20-powers-steps",
+      "date": "2026-11-20",
+      "title": "Powers: steps",
+      "summary": "A power packages tools, documentation, and guidance for one technology so Kiro can use them together."
+    },
+    {
+      "id": "2026-11-21-context-with-file-references-steps",
+      "date": "2026-11-21",
+      "title": "Context with file references: steps",
+      "summary": "You can point Kiro at specific files so the answer is grounded in your code."
+    },
+    {
+      "id": "2026-11-22-vibe-versus-spec-steps",
+      "date": "2026-11-22",
+      "title": "Vibe versus spec: steps",
+      "summary": "Vibe mode suits exploration and small edits, while specs suit features with many parts."
+    },
+    {
+      "id": "2026-11-23-writing-good-prompts-steps",
+      "date": "2026-11-23",
+      "title": "Writing good prompts: steps",
+      "summary": "A good prompt states the goal, the constraints, and the definition of done."
+    },
+    {
+      "id": "2026-11-24-reviewing-agent-diffs-steps",
+      "date": "2026-11-24",
+      "title": "Reviewing agent diffs: steps",
+      "summary": "Agent output is a proposal, and the diff is where you decide."
+    },
+    {
+      "id": "2026-11-25-tests-with-kiro-steps",
+      "date": "2026-11-25",
+      "title": "Tests with Kiro: steps",
+      "summary": "Kiro can write tests, but tests are only useful if they can fail."
+    },
+    {
+      "id": "2026-11-26-refactoring-safely-steps",
+      "date": "2026-11-26",
+      "title": "Refactoring safely: steps",
+      "summary": "Refactors work best when behavior is pinned by tests first."
+    },
+    {
+      "id": "2026-11-27-debugging-with-kiro-steps",
+      "date": "2026-11-27",
+      "title": "Debugging with Kiro: steps",
+      "summary": "Give Kiro the evidence, not only the symptom."
+    },
+    {
+      "id": "2026-11-28-code-review-prep-steps",
+      "date": "2026-11-28",
+      "title": "Code review prep: steps",
+      "summary": "Kiro can prepare your change for review before a teammate sees it."
+    },
+    {
+      "id": "2026-11-29-documentation-upkeep-steps",
+      "date": "2026-11-29",
+      "title": "Documentation upkeep: steps",
+      "summary": "Docs go stale unless updating them is part of the change."
+    },
+    {
+      "id": "2026-11-30-security-review-steps",
+      "date": "2026-11-30",
+      "title": "Security review: steps",
+      "summary": "Treat Kiro output as untrusted until you have reviewed it."
+    },
+    {
+      "id": "2026-12-01-secrets-handling-steps",
+      "date": "2026-12-01",
+      "title": "Secrets handling: steps",
+      "summary": "Secrets never belong in prompts, steering files, or committed config."
+    },
+    {
+      "id": "2026-12-02-monorepo-workflows-steps",
+      "date": "2026-12-02",
+      "title": "Monorepo workflows: steps",
+      "summary": "Large repositories need clear boundaries for what Kiro should look at."
+    },
+    {
+      "id": "2026-12-03-onboarding-with-kiro-steps",
+      "date": "2026-12-03",
+      "title": "Onboarding with Kiro: steps",
+      "summary": "Kiro can help a new teammate learn a codebase quickly."
+    },
+    {
+      "id": "2026-12-04-legacy-code-steps",
+      "date": "2026-12-04",
+      "title": "Legacy code: steps",
+      "summary": "Old code needs understanding before changing."
+    },
+    {
+      "id": "2026-12-05-infrastructure-as-code-steps",
+      "date": "2026-12-05",
+      "title": "Infrastructure as code: steps",
+      "summary": "Kiro can draft infrastructure code, but you own what gets deployed."
+    },
+    {
+      "id": "2026-12-06-working-with-apis-steps",
+      "date": "2026-12-06",
+      "title": "Working with APIs: steps",
+      "summary": "Clear contracts make agent work easier."
+    },
+    {
+      "id": "2026-12-07-data-and-migrations-steps",
+      "date": "2026-12-07",
+      "title": "Data and migrations: steps",
+      "summary": "Database changes are hard to undo, so slow down."
+    },
+    {
+      "id": "2026-12-08-performance-work-steps",
+      "date": "2026-12-08",
+      "title": "Performance work: steps",
+      "summary": "Measure before optimizing."
+    },
+    {
+      "id": "2026-12-09-accessibility-checks-steps",
+      "date": "2026-12-09",
+      "title": "Accessibility checks: steps",
+      "summary": "Accessibility problems are cheaper to fix when found early."
+    },
+    {
+      "id": "2026-12-10-team-rollout-steps",
+      "date": "2026-12-10",
+      "title": "Team rollout: steps",
+      "summary": "A team adopts Kiro faster with shared conventions."
+    },
+    {
+      "id": "2026-12-11-measuring-value-steps",
+      "date": "2026-12-11",
+      "title": "Measuring value: steps",
+      "summary": "Track outcomes, not only usage."
+    },
+    {
+      "id": "2026-12-12-write-requirements-first-pitfall",
+      "date": "2026-12-12",
+      "title": "Write requirements first: pitfall",
+      "summary": "A spec starts with requirements.md, where each requirement says what the system must do and how you will know it is done."
+    },
+    {
+      "id": "2026-12-13-design-before-tasks-pitfall",
+      "date": "2026-12-13",
+      "title": "Design before tasks: pitfall",
+      "summary": "design.md records architecture, data models, and error handling before any code is written."
+    },
+    {
+      "id": "2026-12-14-small-spec-tasks-pitfall",
+      "date": "2026-12-14",
+      "title": "Small spec tasks: pitfall",
+      "summary": "tasks.md breaks a feature into steps that Kiro can execute one at a time."
+    },
+    {
+      "id": "2026-12-15-steering-for-conventions-pitfall",
+      "date": "2026-12-15",
+      "title": "Steering for conventions: pitfall",
+      "summary": "Steering files in .kiro/steering/ give Kiro standing knowledge about your project."
+    },
+    {
+      "id": "2026-12-16-scoped-steering-files-pitfall",
+      "date": "2026-12-16",
+      "title": "Scoped steering files: pitfall",
+      "summary": "Steering can apply always, only for matching files, or only when you reference it manually."
+    },
+    {
+      "id": "2026-12-17-agent-hooks-on-save-pitfall",
+      "date": "2026-12-17",
+      "title": "Agent hooks on save: pitfall",
+      "summary": "A hook runs an agent action when an event fires, such as saving a file."
+    },
+    {
+      "id": "2026-12-18-hooks-for-review-pitfall",
+      "date": "2026-12-18",
+      "title": "Hooks for review: pitfall",
+      "summary": "Hooks can run a review step before work is considered finished."
+    },
+    {
+      "id": "2026-12-19-mcp-servers-basics-pitfall",
+      "date": "2026-12-19",
+      "title": "MCP servers basics: pitfall",
+      "summary": "Model Context Protocol servers give Kiro tools and data beyond your workspace."
+    },
+    {
+      "id": "2026-12-20-mcp-configuration-scope-pitfall",
+      "date": "2026-12-20",
+      "title": "MCP configuration scope: pitfall",
+      "summary": "MCP settings can live at the workspace level or at the user level."
+    },
+    {
+      "id": "2026-12-21-mcp-tool-approval-pitfall",
+      "date": "2026-12-21",
+      "title": "MCP tool approval: pitfall",
+      "summary": "You decide which MCP tools Kiro may run without asking."
+    },
+    {
+      "id": "2026-12-22-cli-chat-sessions-pitfall",
+      "date": "2026-12-22",
+      "title": "CLI chat sessions: pitfall",
+      "summary": "kiro-cli chat opens an interactive session in your terminal, in the current directory."
+    },
+    {
+      "id": "2026-12-23-cli-in-scripts-pitfall",
+      "date": "2026-12-23",
+      "title": "CLI in scripts: pitfall",
+      "summary": "The CLI makes Kiro usable from shell workflows, not only from the IDE."
+    },
+    {
+      "id": "2026-12-24-custom-agents-pitfall",
+      "date": "2026-12-24",
+      "title": "Custom agents: pitfall",
+      "summary": "A custom agent bundles a prompt, tools, and permissions for one kind of job."
+    },
+    {
+      "id": "2026-12-25-agent-permissions-pitfall",
+      "date": "2026-12-25",
+      "title": "Agent permissions: pitfall",
+      "summary": "Permissions decide what an agent can read, write, and run."
+    },
+    {
+      "id": "2026-12-26-powers-pitfall",
+      "date": "2026-12-26",
+      "title": "Powers: pitfall",
+      "summary": "A power packages tools, documentation, and guidance for one technology so Kiro can use them together."
+    },
+    {
+      "id": "2026-12-27-context-with-file-references-pitfall",
+      "date": "2026-12-27",
+      "title": "Context with file references: pitfall",
+      "summary": "You can point Kiro at specific files so the answer is grounded in your code."
+    },
+    {
+      "id": "2026-12-28-vibe-versus-spec-pitfall",
+      "date": "2026-12-28",
+      "title": "Vibe versus spec: pitfall",
+      "summary": "Vibe mode suits exploration and small edits, while specs suit features with many parts."
+    },
+    {
+      "id": "2026-12-29-writing-good-prompts-pitfall",
+      "date": "2026-12-29",
+      "title": "Writing good prompts: pitfall",
+      "summary": "A good prompt states the goal, the constraints, and the definition of done."
+    },
+    {
+      "id": "2026-12-30-reviewing-agent-diffs-pitfall",
+      "date": "2026-12-30",
+      "title": "Reviewing agent diffs: pitfall",
+      "summary": "Agent output is a proposal, and the diff is where you decide."
+    },
+    {
+      "id": "2026-12-31-tests-with-kiro-pitfall",
+      "date": "2026-12-31",
+      "title": "Tests with Kiro: pitfall",
+      "summary": "Kiro can write tests, but tests are only useful if they can fail."
+    },
+    {
+      "id": "2027-01-01-refactoring-safely-pitfall",
+      "date": "2027-01-01",
+      "title": "Refactoring safely: pitfall",
+      "summary": "Refactors work best when behavior is pinned by tests first."
+    },
+    {
+      "id": "2027-01-02-debugging-with-kiro-pitfall",
+      "date": "2027-01-02",
+      "title": "Debugging with Kiro: pitfall",
+      "summary": "Give Kiro the evidence, not only the symptom."
+    },
+    {
+      "id": "2027-01-03-code-review-prep-pitfall",
+      "date": "2027-01-03",
+      "title": "Code review prep: pitfall",
+      "summary": "Kiro can prepare your change for review before a teammate sees it."
+    },
+    {
+      "id": "2027-01-04-documentation-upkeep-pitfall",
+      "date": "2027-01-04",
+      "title": "Documentation upkeep: pitfall",
+      "summary": "Docs go stale unless updating them is part of the change."
+    },
+    {
+      "id": "2027-01-05-security-review-pitfall",
+      "date": "2027-01-05",
+      "title": "Security review: pitfall",
+      "summary": "Treat Kiro output as untrusted until you have reviewed it."
+    },
+    {
+      "id": "2027-01-06-secrets-handling-pitfall",
+      "date": "2027-01-06",
+      "title": "Secrets handling: pitfall",
+      "summary": "Secrets never belong in prompts, steering files, or committed config."
+    },
+    {
+      "id": "2027-01-07-monorepo-workflows-pitfall",
+      "date": "2027-01-07",
+      "title": "Monorepo workflows: pitfall",
+      "summary": "Large repositories need clear boundaries for what Kiro should look at."
+    },
+    {
+      "id": "2027-01-08-onboarding-with-kiro-pitfall",
+      "date": "2027-01-08",
+      "title": "Onboarding with Kiro: pitfall",
+      "summary": "Kiro can help a new teammate learn a codebase quickly."
+    },
+    {
+      "id": "2027-01-09-legacy-code-pitfall",
+      "date": "2027-01-09",
+      "title": "Legacy code: pitfall",
+      "summary": "Old code needs understanding before changing."
+    },
+    {
+      "id": "2027-01-10-infrastructure-as-code-pitfall",
+      "date": "2027-01-10",
+      "title": "Infrastructure as code: pitfall",
+      "summary": "Kiro can draft infrastructure code, but you own what gets deployed."
+    },
+    {
+      "id": "2027-01-11-working-with-apis-pitfall",
+      "date": "2027-01-11",
+      "title": "Working with APIs: pitfall",
+      "summary": "Clear contracts make agent work easier."
+    },
+    {
+      "id": "2027-01-12-data-and-migrations-pitfall",
+      "date": "2027-01-12",
+      "title": "Data and migrations: pitfall",
+      "summary": "Database changes are hard to undo, so slow down."
+    },
+    {
+      "id": "2027-01-13-performance-work-pitfall",
+      "date": "2027-01-13",
+      "title": "Performance work: pitfall",
+      "summary": "Measure before optimizing."
+    },
+    {
+      "id": "2027-01-14-accessibility-checks-pitfall",
+      "date": "2027-01-14",
+      "title": "Accessibility checks: pitfall",
+      "summary": "Accessibility problems are cheaper to fix when found early."
+    },
+    {
+      "id": "2027-01-15-team-rollout-pitfall",
+      "date": "2027-01-15",
+      "title": "Team rollout: pitfall",
+      "summary": "A team adopts Kiro faster with shared conventions."
+    },
+    {
+      "id": "2027-01-16-measuring-value-pitfall",
+      "date": "2027-01-16",
+      "title": "Measuring value: pitfall",
+      "summary": "Track outcomes, not only usage."
+    },
+    {
+      "id": "2027-01-17-write-requirements-first-prompt-to-try",
+      "date": "2027-01-17",
+      "title": "Write requirements first: prompt to try",
+      "summary": "A spec starts with requirements.md, where each requirement says what the system must do and how you will know it is done."
+    },
+    {
+      "id": "2027-01-18-design-before-tasks-prompt-to-try",
+      "date": "2027-01-18",
+      "title": "Design before tasks: prompt to try",
+      "summary": "design.md records architecture, data models, and error handling before any code is written."
+    },
+    {
+      "id": "2027-01-19-small-spec-tasks-prompt-to-try",
+      "date": "2027-01-19",
+      "title": "Small spec tasks: prompt to try",
+      "summary": "tasks.md breaks a feature into steps that Kiro can execute one at a time."
+    },
+    {
+      "id": "2027-01-20-steering-for-conventions-prompt-to-try",
+      "date": "2027-01-20",
+      "title": "Steering for conventions: prompt to try",
+      "summary": "Steering files in .kiro/steering/ give Kiro standing knowledge about your project."
+    },
+    {
+      "id": "2027-01-21-scoped-steering-files-prompt-to-try",
+      "date": "2027-01-21",
+      "title": "Scoped steering files: prompt to try",
+      "summary": "Steering can apply always, only for matching files, or only when you reference it manually."
+    },
+    {
+      "id": "2027-01-22-agent-hooks-on-save-prompt-to-try",
+      "date": "2027-01-22",
+      "title": "Agent hooks on save: prompt to try",
+      "summary": "A hook runs an agent action when an event fires, such as saving a file."
+    },
+    {
+      "id": "2027-01-23-hooks-for-review-prompt-to-try",
+      "date": "2027-01-23",
+      "title": "Hooks for review: prompt to try",
+      "summary": "Hooks can run a review step before work is considered finished."
+    },
+    {
+      "id": "2027-01-24-mcp-servers-basics-prompt-to-try",
+      "date": "2027-01-24",
+      "title": "MCP servers basics: prompt to try",
+      "summary": "Model Context Protocol servers give Kiro tools and data beyond your workspace."
+    },
+    {
+      "id": "2027-01-25-mcp-configuration-scope-prompt-to-try",
+      "date": "2027-01-25",
+      "title": "MCP configuration scope: prompt to try",
+      "summary": "MCP settings can live at the workspace level or at the user level."
+    },
+    {
+      "id": "2027-01-26-mcp-tool-approval-prompt-to-try",
+      "date": "2027-01-26",
+      "title": "MCP tool approval: prompt to try",
+      "summary": "You decide which MCP tools Kiro may run without asking."
+    },
+    {
+      "id": "2027-01-27-cli-chat-sessions-prompt-to-try",
+      "date": "2027-01-27",
+      "title": "CLI chat sessions: prompt to try",
+      "summary": "kiro-cli chat opens an interactive session in your terminal, in the current directory."
+    },
+    {
+      "id": "2027-01-28-cli-in-scripts-prompt-to-try",
+      "date": "2027-01-28",
+      "title": "CLI in scripts: prompt to try",
+      "summary": "The CLI makes Kiro usable from shell workflows, not only from the IDE."
+    },
+    {
+      "id": "2027-01-29-custom-agents-prompt-to-try",
+      "date": "2027-01-29",
+      "title": "Custom agents: prompt to try",
+      "summary": "A custom agent bundles a prompt, tools, and permissions for one kind of job."
+    },
+    {
+      "id": "2027-01-30-agent-permissions-prompt-to-try",
+      "date": "2027-01-30",
+      "title": "Agent permissions: prompt to try",
+      "summary": "Permissions decide what an agent can read, write, and run."
+    },
+    {
+      "id": "2027-01-31-powers-prompt-to-try",
+      "date": "2027-01-31",
+      "title": "Powers: prompt to try",
+      "summary": "A power packages tools, documentation, and guidance for one technology so Kiro can use them together."
+    },
+    {
+      "id": "2027-02-01-context-with-file-references-prompt-to-try",
+      "date": "2027-02-01",
+      "title": "Context with file references: prompt to try",
+      "summary": "You can point Kiro at specific files so the answer is grounded in your code."
+    },
+    {
+      "id": "2027-02-02-vibe-versus-spec-prompt-to-try",
+      "date": "2027-02-02",
+      "title": "Vibe versus spec: prompt to try",
+      "summary": "Vibe mode suits exploration and small edits, while specs suit features with many parts."
+    },
+    {
+      "id": "2027-02-03-writing-good-prompts-prompt-to-try",
+      "date": "2027-02-03",
+      "title": "Writing good prompts: prompt to try",
+      "summary": "A good prompt states the goal, the constraints, and the definition of done."
+    },
+    {
+      "id": "2027-02-04-reviewing-agent-diffs-prompt-to-try",
+      "date": "2027-02-04",
+      "title": "Reviewing agent diffs: prompt to try",
+      "summary": "Agent output is a proposal, and the diff is where you decide."
+    },
+    {
+      "id": "2027-02-05-tests-with-kiro-prompt-to-try",
+      "date": "2027-02-05",
+      "title": "Tests with Kiro: prompt to try",
+      "summary": "Kiro can write tests, but tests are only useful if they can fail."
+    },
+    {
+      "id": "2027-02-06-refactoring-safely-prompt-to-try",
+      "date": "2027-02-06",
+      "title": "Refactoring safely: prompt to try",
+      "summary": "Refactors work best when behavior is pinned by tests first."
+    },
+    {
+      "id": "2027-02-07-debugging-with-kiro-prompt-to-try",
+      "date": "2027-02-07",
+      "title": "Debugging with Kiro: prompt to try",
+      "summary": "Give Kiro the evidence, not only the symptom."
+    },
+    {
+      "id": "2027-02-08-code-review-prep-prompt-to-try",
+      "date": "2027-02-08",
+      "title": "Code review prep: prompt to try",
+      "summary": "Kiro can prepare your change for review before a teammate sees it."
+    },
+    {
+      "id": "2027-02-09-documentation-upkeep-prompt-to-try",
+      "date": "2027-02-09",
+      "title": "Documentation upkeep: prompt to try",
+      "summary": "Docs go stale unless updating them is part of the change."
+    },
+    {
+      "id": "2027-02-10-security-review-prompt-to-try",
+      "date": "2027-02-10",
+      "title": "Security review: prompt to try",
+      "summary": "Treat Kiro output as untrusted until you have reviewed it."
+    },
+    {
+      "id": "2027-02-11-secrets-handling-prompt-to-try",
+      "date": "2027-02-11",
+      "title": "Secrets handling: prompt to try",
+      "summary": "Secrets never belong in prompts, steering files, or committed config."
+    },
+    {
+      "id": "2027-02-12-monorepo-workflows-prompt-to-try",
+      "date": "2027-02-12",
+      "title": "Monorepo workflows: prompt to try",
+      "summary": "Large repositories need clear boundaries for what Kiro should look at."
+    },
+    {
+      "id": "2027-02-13-onboarding-with-kiro-prompt-to-try",
+      "date": "2027-02-13",
+      "title": "Onboarding with Kiro: prompt to try",
+      "summary": "Kiro can help a new teammate learn a codebase quickly."
+    },
+    {
+      "id": "2027-02-14-legacy-code-prompt-to-try",
+      "date": "2027-02-14",
+      "title": "Legacy code: prompt to try",
+      "summary": "Old code needs understanding before changing."
+    },
+    {
+      "id": "2027-02-15-infrastructure-as-code-prompt-to-try",
+      "date": "2027-02-15",
+      "title": "Infrastructure as code: prompt to try",
+      "summary": "Kiro can draft infrastructure code, but you own what gets deployed."
+    },
+    {
+      "id": "2027-02-16-working-with-apis-prompt-to-try",
+      "date": "2027-02-16",
+      "title": "Working with APIs: prompt to try",
+      "summary": "Clear contracts make agent work easier."
+    },
+    {
+      "id": "2027-02-17-data-and-migrations-prompt-to-try",
+      "date": "2027-02-17",
+      "title": "Data and migrations: prompt to try",
+      "summary": "Database changes are hard to undo, so slow down."
+    },
+    {
+      "id": "2027-02-18-performance-work-prompt-to-try",
+      "date": "2027-02-18",
+      "title": "Performance work: prompt to try",
+      "summary": "Measure before optimizing."
+    },
+    {
+      "id": "2027-02-19-accessibility-checks-prompt-to-try",
+      "date": "2027-02-19",
+      "title": "Accessibility checks: prompt to try",
+      "summary": "Accessibility problems are cheaper to fix when found early."
+    },
+    {
+      "id": "2027-02-20-team-rollout-prompt-to-try",
+      "date": "2027-02-20",
+      "title": "Team rollout: prompt to try",
+      "summary": "A team adopts Kiro faster with shared conventions."
+    },
+    {
+      "id": "2027-02-21-measuring-value-prompt-to-try",
+      "date": "2027-02-21",
+      "title": "Measuring value: prompt to try",
+      "summary": "Track outcomes, not only usage."
+    },
+    {
+      "id": "2027-02-22-write-requirements-first-checklist",
+      "date": "2027-02-22",
+      "title": "Write requirements first: checklist",
+      "summary": "A spec starts with requirements.md, where each requirement says what the system must do and how you will know it is done."
+    },
+    {
+      "id": "2027-02-23-design-before-tasks-checklist",
+      "date": "2027-02-23",
+      "title": "Design before tasks: checklist",
+      "summary": "design.md records architecture, data models, and error handling before any code is written."
+    },
+    {
+      "id": "2027-02-24-small-spec-tasks-checklist",
+      "date": "2027-02-24",
+      "title": "Small spec tasks: checklist",
+      "summary": "tasks.md breaks a feature into steps that Kiro can execute one at a time."
+    },
+    {
+      "id": "2027-02-25-steering-for-conventions-checklist",
+      "date": "2027-02-25",
+      "title": "Steering for conventions: checklist",
+      "summary": "Steering files in .kiro/steering/ give Kiro standing knowledge about your project."
+    },
+    {
+      "id": "2027-02-26-scoped-steering-files-checklist",
+      "date": "2027-02-26",
+      "title": "Scoped steering files: checklist",
+      "summary": "Steering can apply always, only for matching files, or only when you reference it manually."
+    },
+    {
+      "id": "2027-02-27-agent-hooks-on-save-checklist",
+      "date": "2027-02-27",
+      "title": "Agent hooks on save: checklist",
+      "summary": "A hook runs an agent action when an event fires, such as saving a file."
+    },
+    {
+      "id": "2027-02-28-hooks-for-review-checklist",
+      "date": "2027-02-28",
+      "title": "Hooks for review: checklist",
+      "summary": "Hooks can run a review step before work is considered finished."
+    },
+    {
+      "id": "2027-03-01-mcp-servers-basics-checklist",
+      "date": "2027-03-01",
+      "title": "MCP servers basics: checklist",
+      "summary": "Model Context Protocol servers give Kiro tools and data beyond your workspace."
+    },
+    {
+      "id": "2027-03-02-mcp-configuration-scope-checklist",
+      "date": "2027-03-02",
+      "title": "MCP configuration scope: checklist",
+      "summary": "MCP settings can live at the workspace level or at the user level."
+    },
+    {
+      "id": "2027-03-03-mcp-tool-approval-checklist",
+      "date": "2027-03-03",
+      "title": "MCP tool approval: checklist",
+      "summary": "You decide which MCP tools Kiro may run without asking."
+    },
+    {
+      "id": "2027-03-04-cli-chat-sessions-checklist",
+      "date": "2027-03-04",
+      "title": "CLI chat sessions: checklist",
+      "summary": "kiro-cli chat opens an interactive session in your terminal, in the current directory."
+    },
+    {
+      "id": "2027-03-05-cli-in-scripts-checklist",
+      "date": "2027-03-05",
+      "title": "CLI in scripts: checklist",
+      "summary": "The CLI makes Kiro usable from shell workflows, not only from the IDE."
+    },
+    {
+      "id": "2027-03-06-custom-agents-checklist",
+      "date": "2027-03-06",
+      "title": "Custom agents: checklist",
+      "summary": "A custom agent bundles a prompt, tools, and permissions for one kind of job."
+    },
+    {
+      "id": "2027-03-07-agent-permissions-checklist",
+      "date": "2027-03-07",
+      "title": "Agent permissions: checklist",
+      "summary": "Permissions decide what an agent can read, write, and run."
+    },
+    {
+      "id": "2027-03-08-powers-checklist",
+      "date": "2027-03-08",
+      "title": "Powers: checklist",
+      "summary": "A power packages tools, documentation, and guidance for one technology so Kiro can use them together."
+    },
+    {
+      "id": "2027-03-09-context-with-file-references-checklist",
+      "date": "2027-03-09",
+      "title": "Context with file references: checklist",
+      "summary": "You can point Kiro at specific files so the answer is grounded in your code."
+    },
+    {
+      "id": "2027-03-10-vibe-versus-spec-checklist",
+      "date": "2027-03-10",
+      "title": "Vibe versus spec: checklist",
+      "summary": "Vibe mode suits exploration and small edits, while specs suit features with many parts."
+    },
+    {
+      "id": "2027-03-11-writing-good-prompts-checklist",
+      "date": "2027-03-11",
+      "title": "Writing good prompts: checklist",
+      "summary": "A good prompt states the goal, the constraints, and the definition of done."
+    },
+    {
+      "id": "2027-03-12-reviewing-agent-diffs-checklist",
+      "date": "2027-03-12",
+      "title": "Reviewing agent diffs: checklist",
+      "summary": "Agent output is a proposal, and the diff is where you decide."
+    },
+    {
+      "id": "2027-03-13-tests-with-kiro-checklist",
+      "date": "2027-03-13",
+      "title": "Tests with Kiro: checklist",
+      "summary": "Kiro can write tests, but tests are only useful if they can fail."
+    },
+    {
+      "id": "2027-03-14-refactoring-safely-checklist",
+      "date": "2027-03-14",
+      "title": "Refactoring safely: checklist",
+      "summary": "Refactors work best when behavior is pinned by tests first."
+    },
+    {
+      "id": "2027-03-15-debugging-with-kiro-checklist",
+      "date": "2027-03-15",
+      "title": "Debugging with Kiro: checklist",
+      "summary": "Give Kiro the evidence, not only the symptom."
+    },
+    {
+      "id": "2027-03-16-code-review-prep-checklist",
+      "date": "2027-03-16",
+      "title": "Code review prep: checklist",
+      "summary": "Kiro can prepare your change for review before a teammate sees it."
+    },
+    {
+      "id": "2027-03-17-documentation-upkeep-checklist",
+      "date": "2027-03-17",
+      "title": "Documentation upkeep: checklist",
+      "summary": "Docs go stale unless updating them is part of the change."
+    },
+    {
+      "id": "2027-03-18-security-review-checklist",
+      "date": "2027-03-18",
+      "title": "Security review: checklist",
+      "summary": "Treat Kiro output as untrusted until you have reviewed it."
+    },
+    {
+      "id": "2027-03-19-secrets-handling-checklist",
+      "date": "2027-03-19",
+      "title": "Secrets handling: checklist",
+      "summary": "Secrets never belong in prompts, steering files, or committed config."
+    },
+    {
+      "id": "2027-03-20-monorepo-workflows-checklist",
+      "date": "2027-03-20",
+      "title": "Monorepo workflows: checklist",
+      "summary": "Large repositories need clear boundaries for what Kiro should look at."
+    },
+    {
+      "id": "2027-03-21-onboarding-with-kiro-checklist",
+      "date": "2027-03-21",
+      "title": "Onboarding with Kiro: checklist",
+      "summary": "Kiro can help a new teammate learn a codebase quickly."
+    },
+    {
+      "id": "2027-03-22-legacy-code-checklist",
+      "date": "2027-03-22",
+      "title": "Legacy code: checklist",
+      "summary": "Old code needs understanding before changing."
+    },
+    {
+      "id": "2027-03-23-infrastructure-as-code-checklist",
+      "date": "2027-03-23",
+      "title": "Infrastructure as code: checklist",
+      "summary": "Kiro can draft infrastructure code, but you own what gets deployed."
+    },
+    {
+      "id": "2027-03-24-working-with-apis-checklist",
+      "date": "2027-03-24",
+      "title": "Working with APIs: checklist",
+      "summary": "Clear contracts make agent work easier."
+    },
+    {
+      "id": "2027-03-25-data-and-migrations-checklist",
+      "date": "2027-03-25",
+      "title": "Data and migrations: checklist",
+      "summary": "Database changes are hard to undo, so slow down."
+    },
+    {
+      "id": "2027-03-26-performance-work-checklist",
+      "date": "2027-03-26",
+      "title": "Performance work: checklist",
+      "summary": "Measure before optimizing."
+    },
+    {
+      "id": "2027-03-27-accessibility-checks-checklist",
+      "date": "2027-03-27",
+      "title": "Accessibility checks: checklist",
+      "summary": "Accessibility problems are cheaper to fix when found early."
+    },
+    {
+      "id": "2027-03-28-team-rollout-checklist",
+      "date": "2027-03-28",
+      "title": "Team rollout: checklist",
+      "summary": "A team adopts Kiro faster with shared conventions."
+    },
+    {
+      "id": "2027-03-29-measuring-value-checklist",
+      "date": "2027-03-29",
+      "title": "Measuring value: checklist",
+      "summary": "Track outcomes, not only usage."
+    },
+    {
+      "id": "2027-03-30-write-requirements-first-team-habit",
+      "date": "2027-03-30",
+      "title": "Write requirements first: team habit",
+      "summary": "A spec starts with requirements.md, where each requirement says what the system must do and how you will know it is done."
+    },
+    {
+      "id": "2027-03-31-design-before-tasks-team-habit",
+      "date": "2027-03-31",
+      "title": "Design before tasks: team habit",
+      "summary": "design.md records architecture, data models, and error handling before any code is written."
+    },
+    {
+      "id": "2027-04-01-small-spec-tasks-team-habit",
+      "date": "2027-04-01",
+      "title": "Small spec tasks: team habit",
+      "summary": "tasks.md breaks a feature into steps that Kiro can execute one at a time."
+    },
+    {
+      "id": "2027-04-02-steering-for-conventions-team-habit",
+      "date": "2027-04-02",
+      "title": "Steering for conventions: team habit",
+      "summary": "Steering files in .kiro/steering/ give Kiro standing knowledge about your project."
+    },
+    {
+      "id": "2027-04-03-scoped-steering-files-team-habit",
+      "date": "2027-04-03",
+      "title": "Scoped steering files: team habit",
+      "summary": "Steering can apply always, only for matching files, or only when you reference it manually."
+    },
+    {
+      "id": "2027-04-04-agent-hooks-on-save-team-habit",
+      "date": "2027-04-04",
+      "title": "Agent hooks on save: team habit",
+      "summary": "A hook runs an agent action when an event fires, such as saving a file."
+    },
+    {
+      "id": "2027-04-05-hooks-for-review-team-habit",
+      "date": "2027-04-05",
+      "title": "Hooks for review: team habit",
+      "summary": "Hooks can run a review step before work is considered finished."
+    },
+    {
+      "id": "2027-04-06-mcp-servers-basics-team-habit",
+      "date": "2027-04-06",
+      "title": "MCP servers basics: team habit",
+      "summary": "Model Context Protocol servers give Kiro tools and data beyond your workspace."
+    },
+    {
+      "id": "2027-04-07-mcp-configuration-scope-team-habit",
+      "date": "2027-04-07",
+      "title": "MCP configuration scope: team habit",
+      "summary": "MCP settings can live at the workspace level or at the user level."
+    },
+    {
+      "id": "2027-04-08-mcp-tool-approval-team-habit",
+      "date": "2027-04-08",
+      "title": "MCP tool approval: team habit",
+      "summary": "You decide which MCP tools Kiro may run without asking."
+    },
+    {
+      "id": "2027-04-09-cli-chat-sessions-team-habit",
+      "date": "2027-04-09",
+      "title": "CLI chat sessions: team habit",
+      "summary": "kiro-cli chat opens an interactive session in your terminal, in the current directory."
+    },
+    {
+      "id": "2027-04-10-cli-in-scripts-team-habit",
+      "date": "2027-04-10",
+      "title": "CLI in scripts: team habit",
+      "summary": "The CLI makes Kiro usable from shell workflows, not only from the IDE."
+    },
+    {
+      "id": "2027-04-11-custom-agents-team-habit",
+      "date": "2027-04-11",
+      "title": "Custom agents: team habit",
+      "summary": "A custom agent bundles a prompt, tools, and permissions for one kind of job."
+    },
+    {
+      "id": "2027-04-12-agent-permissions-team-habit",
+      "date": "2027-04-12",
+      "title": "Agent permissions: team habit",
+      "summary": "Permissions decide what an agent can read, write, and run."
+    },
+    {
+      "id": "2027-04-13-powers-team-habit",
+      "date": "2027-04-13",
+      "title": "Powers: team habit",
+      "summary": "A power packages tools, documentation, and guidance for one technology so Kiro can use them together."
+    },
+    {
+      "id": "2027-04-14-context-with-file-references-team-habit",
+      "date": "2027-04-14",
+      "title": "Context with file references: team habit",
+      "summary": "You can point Kiro at specific files so the answer is grounded in your code."
+    },
+    {
+      "id": "2027-04-15-vibe-versus-spec-team-habit",
+      "date": "2027-04-15",
+      "title": "Vibe versus spec: team habit",
+      "summary": "Vibe mode suits exploration and small edits, while specs suit features with many parts."
+    },
+    {
+      "id": "2027-04-16-writing-good-prompts-team-habit",
+      "date": "2027-04-16",
+      "title": "Writing good prompts: team habit",
+      "summary": "A good prompt states the goal, the constraints, and the definition of done."
+    },
+    {
+      "id": "2027-04-17-reviewing-agent-diffs-team-habit",
+      "date": "2027-04-17",
+      "title": "Reviewing agent diffs: team habit",
+      "summary": "Agent output is a proposal, and the diff is where you decide."
+    },
+    {
+      "id": "2027-04-18-tests-with-kiro-team-habit",
+      "date": "2027-04-18",
+      "title": "Tests with Kiro: team habit",
+      "summary": "Kiro can write tests, but tests are only useful if they can fail."
+    },
+    {
+      "id": "2027-04-19-refactoring-safely-team-habit",
+      "date": "2027-04-19",
+      "title": "Refactoring safely: team habit",
+      "summary": "Refactors work best when behavior is pinned by tests first."
+    },
+    {
+      "id": "2027-04-20-debugging-with-kiro-team-habit",
+      "date": "2027-04-20",
+      "title": "Debugging with Kiro: team habit",
+      "summary": "Give Kiro the evidence, not only the symptom."
+    },
+    {
+      "id": "2027-04-21-code-review-prep-team-habit",
+      "date": "2027-04-21",
+      "title": "Code review prep: team habit",
+      "summary": "Kiro can prepare your change for review before a teammate sees it."
+    },
+    {
+      "id": "2027-04-22-documentation-upkeep-team-habit",
+      "date": "2027-04-22",
+      "title": "Documentation upkeep: team habit",
+      "summary": "Docs go stale unless updating them is part of the change."
+    },
+    {
+      "id": "2027-04-23-security-review-team-habit",
+      "date": "2027-04-23",
+      "title": "Security review: team habit",
+      "summary": "Treat Kiro output as untrusted until you have reviewed it."
+    },
+    {
+      "id": "2027-04-24-secrets-handling-team-habit",
+      "date": "2027-04-24",
+      "title": "Secrets handling: team habit",
+      "summary": "Secrets never belong in prompts, steering files, or committed config."
+    },
+    {
+      "id": "2027-04-25-monorepo-workflows-team-habit",
+      "date": "2027-04-25",
+      "title": "Monorepo workflows: team habit",
+      "summary": "Large repositories need clear boundaries for what Kiro should look at."
+    },
+    {
+      "id": "2027-04-26-onboarding-with-kiro-team-habit",
+      "date": "2027-04-26",
+      "title": "Onboarding with Kiro: team habit",
+      "summary": "Kiro can help a new teammate learn a codebase quickly."
+    },
+    {
+      "id": "2027-04-27-legacy-code-team-habit",
+      "date": "2027-04-27",
+      "title": "Legacy code: team habit",
+      "summary": "Old code needs understanding before changing."
+    },
+    {
+      "id": "2027-04-28-infrastructure-as-code-team-habit",
+      "date": "2027-04-28",
+      "title": "Infrastructure as code: team habit",
+      "summary": "Kiro can draft infrastructure code, but you own what gets deployed."
+    },
+    {
+      "id": "2027-04-29-working-with-apis-team-habit",
+      "date": "2027-04-29",
+      "title": "Working with APIs: team habit",
+      "summary": "Clear contracts make agent work easier."
+    },
+    {
+      "id": "2027-04-30-data-and-migrations-team-habit",
+      "date": "2027-04-30",
+      "title": "Data and migrations: team habit",
+      "summary": "Database changes are hard to undo, so slow down."
+    }
+  ]
+}
