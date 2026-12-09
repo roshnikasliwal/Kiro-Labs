@@ -151,7 +151,28 @@
     };
   }
 
+  // Monday (YYYY-MM-DD) of the week containing the given date, computed in UTC.
+  function weekStart(date) {
+    var d = new Date(date + 'T00:00:00Z');
+    d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7));
+    return d.toISOString().slice(0, 10);
+  }
+
+  // Groups posts by month, then by week, both ascending. Posts in a week are sorted by date.
+  function groupPosts(posts) {
+    var months = [], byMonth = {};
+    posts.slice().sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; }).forEach(function (p) {
+      var key = p.date.slice(0, 7), m = byMonth[key];
+      if (!m) { m = byMonth[key] = { month: key, weeks: [] }; months.push(m); }
+      var ws = weekStart(p.date), w = m.weeks.filter(function (x) { return x.week === ws; })[0];
+      if (!w) { w = { week: ws, posts: [] }; m.weeks.push(w); }
+      w.posts.push(p);
+    });
+    return months;
+  }
+
   return {
+    weekStart: weekStart, groupPosts: groupPosts,
     escapeHtml: escapeHtml, renderMarkdown: renderMarkdown, filterTracks: filterTracks,
     splitTrackBlocks: splitTrackBlocks, emptyProgress: emptyProgress, getLab: getLab,
     setLabDone: setLabDone, setCheck: setCheck, pathProgress: pathProgress, computeStats: computeStats

@@ -66,3 +66,19 @@ test('computeStats', () => {
   const s = L.computeStats({ tracks: [{}, {}, {}, {}], paths: [{}, {}], labs: [{ minutes: 30 }, { minutes: 45 }, { minutes: 15 }] });
   assert.deepStrictEqual(s, { labs: 3, paths: 2, hours: 1.5, tracks: 4 });
 });
+
+test('weekStart returns the Monday of the week', () => {
+  assert.strictEqual(L.weekStart('2026-10-01'), '2026-09-28');
+  assert.strictEqual(L.weekStart('2026-10-04'), '2026-09-28');
+  assert.strictEqual(L.weekStart('2026-10-05'), '2026-10-05');
+});
+
+test('groupPosts groups by month then week, sorted', () => {
+  const g = L.groupPosts([
+    { id: 'c', date: '2026-10-05' }, { id: 'a', date: '2026-09-30' },
+    { id: 'b', date: '2026-10-01' }
+  ]);
+  assert.deepStrictEqual(g.map((m) => m.month), ['2026-09', '2026-10']);
+  assert.deepStrictEqual(g[1].weeks.map((w) => [w.week, w.posts.map((p) => p.id)]),
+    [['2026-09-28', ['b']], ['2026-10-05', ['c']]]);
+});

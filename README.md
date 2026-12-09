@@ -32,6 +32,14 @@ npm test                              # unit tests for docs/assets/lib.js
 
 Avoid em dashes in content; the validator rejects them.
 
+## Posts
+
+Posts are short dated Kiro tips listed at `docs/posts.html`. There is one post per day from 2026-10-01 to 2027-04-30, so every full week has 7.
+
+1. Create `docs/data/posts/<id>.md` where `<id>` is `<date>-<slug>`.
+2. Add `{ "id", "date", "title", "summary" }` to `docs/data/posts.json`.
+3. Run `npm run validate && npm test`. The validator checks that each post has a file and a valid date, and that every day in the range has exactly one post.
+
 ## Enable GitHub Pages
 
 1. Push the branch and merge it into `main`.
